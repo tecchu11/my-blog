@@ -8,6 +8,7 @@
         "preview": "next build && next start",
         "start": "next start",
         "lint": "oxlint",
+        "typecheck": "next typegen && tsc --noEmit",
         "fmt": "prettier --write ."
     },
     "dependencies": {
