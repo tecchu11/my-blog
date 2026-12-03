@@ -34,7 +34,7 @@
         "@content-collections/core": "0.15.3",
         "@content-collections/mdx": "0.2.2",
         "@content-collections/next": "0.2.11",
-        "oxlint": "1.95.0",
+        "oxlint": "1.96.0",
         "prettier": "3.10.1",
         "zod": "4.6.7"
     }
